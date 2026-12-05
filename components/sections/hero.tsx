@@ -11,7 +11,7 @@ export function Hero({ settings }: { settings: SiteSettings | null }) {
   const image = settings?.heroImage ?? null
 
   return (
-    <section className="bg-linear-to-b from-brand-50 to-white">
+    <section>
       <Container
         className={cn(
           'grid items-center gap-10 py-16 lg:py-24',
@@ -22,7 +22,7 @@ export function Hero({ settings }: { settings: SiteSettings | null }) {
           <h1 className="font-display text-4xl font-bold tracking-tight text-ink sm:text-5xl">
             {title}
           </h1>
-          <p className="mt-5 text-lg leading-relaxed text-slate-600">{subtitle}</p>
+          <p className="mt-5 text-lg leading-relaxed text-slate-700">{subtitle}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Button href="/produits" size="lg">
               Découvrir le catalogue

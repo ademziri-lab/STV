@@ -5,6 +5,7 @@ import { ContactCta } from '@/components/sections/contact-cta'
 import { FeaturedCategories } from '@/components/sections/featured-categories'
 import { FeaturedProducts } from '@/components/sections/featured-products'
 import { Hero } from '@/components/sections/hero'
+import { HomeBackground } from '@/components/sections/home-background'
 import { site } from '@/lib/site'
 import {
   getBanners,
@@ -29,13 +30,13 @@ export default async function HomePage() {
   ])
 
   return (
-    <>
+    <HomeBackground>
       <BannerCarousel banners={banners} />
       <Hero settings={settings} />
       <FeaturedCategories categories={categories} />
       <FeaturedProducts products={featured} />
       <BrandsStrip brands={brands} />
       <ContactCta phone={settings?.phone ?? site.phone} />
-    </>
+    </HomeBackground>
   )
 }

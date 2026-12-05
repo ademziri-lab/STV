@@ -9,7 +9,7 @@ export function FeaturedProducts({ products }: { products: ProductCardData[] }) 
   if (products.length === 0) return null
 
   return (
-    <section className="bg-surface py-16 lg:py-20">
+        <section className="py-16 lg:py-20">
       <Container>
         <SectionHeading
           eyebrow="Sélection"
@@ -25,7 +25,7 @@ export function FeaturedProducts({ products }: { products: ProductCardData[] }) 
         </div>
         <div className="mt-10 text-center">
           <Button href="/produits" variant="outline" size="lg">
-            Voir tout le catalogue
+            voir tout le catalogue
           </Button>
         </div>
       </Container>
